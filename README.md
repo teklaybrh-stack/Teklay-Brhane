@@ -1,6 +1,6 @@
 # Heart Disease Risk Prediction Dataset
 
-## Dataset Details
+## Dataset sources
 - **Title:** Heart Disease Risk Prediction Dataset
 - **Author / Uploader:** Mohamed Ahmed Tawfik and 1 collaborator
 - **URL:** https://www.kaggle.com/datasets/mohamedtawfik/heart-disease-risk-prediction-dataset
