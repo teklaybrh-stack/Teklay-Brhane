@@ -6,7 +6,7 @@
 - **URL:** https://www.kaggle.com/datasets/mohamedtawfik/heart-disease-risk-prediction-dataset
 - **License:** CC0 1.0 Public Domain (verify on Kaggle)
 - **Rows / Samples:** 70,000 samples
-- **Columns:** [Check Kaggle Data tab and write number]
+- **Columns:** [19]
 - **Description:** Synthetic Heart Disease Risk Prediction Dataset: A Comprehensive Collection. Designed to predict the risk of heart disease based on a combination of symptoms, lifestyle factors, and medical history. Each row represents a patient with clinical indicators for classification tasks.
 - **Original collection dates:** Not specified (synthetic data)
 - **Date downloaded:** December 2026
